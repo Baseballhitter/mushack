@@ -10,5 +10,8 @@
   "Minecraft-Versions": [
     "${project.minecraft_version}"
   ],
-  "accessWidener": "mushack.accesswidener"
+  "Access-Wideners": [
+    "mushack.accesswidener"
+    ],
+  "mixins": "PlayerTabOverlayMixin"
 }
