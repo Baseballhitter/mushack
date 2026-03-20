@@ -1,6 +1,8 @@
 # Highwaybuilder for Rusherhack
 ### Made by [Musheck](https://musheck.dev/)
 
+test
+
 ## Download and setup
 
 1. Download [latest release](https://github.com/musheck/mushack/releases/latest).
